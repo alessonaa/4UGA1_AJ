@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A L E S S I T A -->
+<!-- e j e m p l o    u n o -->
+<libro id="1" autor="Alessandra Juarez" anio="2026" disponible="true">
+    <titulo> Introduccion a Amazon Web Services </titulo>
+    <editorial> Editorial Tech </editorial>
+</libro>

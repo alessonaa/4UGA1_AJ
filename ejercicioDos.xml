@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaracion XML: version y codificacion-->
+<!-- A L E S S I T A -->
+<!-- e j e r c i c i o   D o s -->
+
+<catalogo>
+    <!-- Ejemplos dados -->
+    <producto>
+        <nombre> Smartphone XYZ </nombre>
+        <descripcion> Un smartphone avanzado con excelentes caracteristicas </descripcion>
+        <precio> 499.99 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla"> 5.5 pulgadas </caracteristica>
+            <caracteristica nombre="Procesador"> Snapdragon 855 </caracteristica>
+            <caracteristica nombre="Memoria RAM"> 6 GB </caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre> Tablet ABC </nombre>
+        <descripcion> Una tablet versatil para el trabajo y el entretenimiento </descripcion>
+        <precio> 299.99 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla"> 10.1 pulgadas </caracteristica>
+            <caracteristica nombre="Procesador"> Intel Core i5 </caracteristica>
+            <caracteristica nombre="Memoria interna"> 128 GB </caracteristica>
+            <caracteristica nombre="Sistema operativo"> Android 10 </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- MacroSistemas -->
+    <producto>
+        <nombre> Laptop ASUS TUF Gaming A15 </nombre>
+        <descripcion> Computadora portátil para videojuegos de alto rendimiento con refrigeración optimizada </descripcion>
+        <precio> 8499.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla"> 15.6 FHD 144Hz </caracteristica>
+            <caracteristica nombre="Procesador"> AMD Ryzen 7 7735HS </caracteristica>
+            <caracteristica nombre="Memoria RAM"> 16 GB DDR5 </caracteristica>
+            <caracteristica nombre="Almacenamiento"> 512 GB SSD NVMe </caracteristica>
+            <caracteristica nombre="Tarjeta Gráfica"> NVIDIA GeForce RTX 4050 6GB </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- MacroSistemas -->
+    <producto>
+        <nombre> Impresora Multifuncional Epson EcoTank L3250 </nombre>
+        <descripcion> Impresora multifuncional de tanque de tinta con conectividad Wi-Fi y alto rendimiento </descripcion>
+        <precio> 1699.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Tipo"> Multifuncional de Tinta (Tinta Continua) </caracteristica>
+            <caracteristica nombre="Conectividad"> Wi-Fi, Wi-Fi Direct, USB </caracteristica>
+            <caracteristica nombre="Resolución de Impresión"> 5760 x 1440 dpi </caracteristica>
+            <caracteristica nombre="Velocidad de Impresión"> 33 ppm negro / 15 ppm color </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- MacroSistemas -->
+    <producto>
+        <nombre> Router Wi-Fi 6 TP-Link Archer AX12 </nombre>
+        <descripcion> Router Gigabit de doble banda con tecnología Wi-Fi 6 para conexiones ultra rápidas </descripcion>
+        <precio> 449.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Estándar Wi-Fi"> Wi-Fi 6 (802.11ax) </caracteristica>
+            <caracteristica nombre="Velocidad"> 1201 Mbps (5GHz) + 300 Mbps (2.4GHz) </caracteristica>
+            <caracteristica nombre="Puertos"> 1 Port WAN Gigabit, 3 Ports LAN Gigabit </caracteristica>
+            <caracteristica nombre="Antenas"> 4 Antenas Externas de Alto Rendimiento </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- Intelaf -->
+    <producto>
+        <nombre> Tarjeta de Video MSI GeForce RTX 4060 Ventus 2X 8G </nombre>
+        <descripcion> Tarjeta gráfica de última generación para gaming 1080p y creación de contenido </descripcion>
+        <precio> 3299.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Memoria de Video"> 8 GB GDDR6 </caracteristica>
+            <caracteristica nombre="Interfaz de Memoria"> 128-bit </caracteristica>
+            <caracteristica nombre="Salidas"> 3x DisplayPort 1.4a, 1x HDMI 2.1a </caracteristica>
+            <caracteristica nombre="Enfriamiento"> Doble ventilador TORX Fan 4.0 </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- Intelaf -->
+    <producto>
+        <nombre> Monitor Gaming LG UltraGear 24GQ50F-B </nombre>
+        <descripcion> Monitor para juegos con frecuencia de actualización ultra rápida y tasa de respuesta mínima </descripcion>
+        <precio> 1399.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla"> 23.8 pulgadas Full HD (1920x1080) </caracteristica>
+            <caracteristica nombre="Tasa de Refresco"> 165 Hz </caracteristica>
+            <caracteristica nombre="Tiempo de Respuesta"> 1 ms MBR </caracteristica>
+            <caracteristica nombre="Tecnología"> AMD FreeSync Premium </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- Intelaf -->
+    <producto>
+        <nombre> Procesador Intel Core i7-14700K </nombre>
+        <descripcion> Procesador de 14a generación desbloqueado para overclocking y rendimiento extremo </descripcion>
+        <precio> 4299.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Núcleos/Hilos"> 20 Núcleos (8 P-Cores / 12 E-Cores) / 28 Hilos </caracteristica>
+            <caracteristica nombre="Frecuencia Turbo"> Hasta 5.6 GHz </caracteristica>
+            <caracteristica nombre="Socket"> LGA1700 </caracteristica>
+            <caracteristica nombre="Memoria Soportada"> DDR4 / DDR5 </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- TeraGuate -->
+    <producto>
+        <nombre> Combo Teclado Mecánico y Mouse Redragon S101-BA </nombre>
+        <descripcion> Kit periférico de entrada esencial para gamers con iluminación RGB </descripcion>
+        <precio> 349.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Teclado"> Mecánico Membrana con retroiluminación RGB </caracteristica>
+            <caracteristica nombre="Mouse DPI"> Hasta 3200 DPI ajustables </caracteristica>
+            <caracteristica nombre="Conexión"> USB trenzado con conector en chapado de oro </caracteristica>
+            <caracteristica nombre="Compatibilidad"> Windows / Mac OS </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- TeraGuate -->
+    <producto>
+        <nombre> Audífonos Gamer HyperX Cloud II Red </nombre>
+        <descripcion> Auriculares con sonido envolvente virtual 7.1 y almohadillas de viscoelástica para máximo confort </descripcion>
+        <precio> 799.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Audio"> Sonido Envolvente Virtual 7.1 </caracteristica>
+            <caracteristica nombre="Micrófono"> Desmontable con cancelación de ruido </caracteristica>
+            <caracteristica nombre="Altavoces"> Controladores de 53 mm </caracteristica>
+            <caracteristica nombre="Conexión"> Jack 3.5mm / Caja de control USB </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- Kemik -->
+    <producto>
+        <nombre> Smartwatch Xiaomi Redmi Watch 3 Active </nombre>
+        <descripcion> Reloj inteligente con monitoreo de salud, GPS integrado y más de 100 modos deportivos </descripcion>
+        <precio> 389.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla"> LCD de 1.83 pulgadas </caracteristica>
+            <caracteristica nombre="Batería"> Hasta 12 días de duración </caracteristica>
+            <caracteristica nombre="Resistencia al Agua"> 5 ATM (hasta 50 metros) </caracteristica>
+            <caracteristica nombre="Sensores"> Ritmo cardíaco, Oxígeno en sangre (SpO2), Acelerómetro </caracteristica>
+        </caracteristicas>
+    </producto>
+    <!-- Kemik -->
+    <producto>
+        <nombre> Silla Gamer Cougar Armor ONE Black </nombre>
+        <descripcion> Silla ergonómica diseñada para largas sesiones de juego o trabajo en oficina </descripcion>
+        <precio> 1899.00 </precio>
+        <caracteristicas>
+            <caracteristica nombre="Material"> Cuero sintético de PVC transpirable </caracteristica>
+            <caracteristica nombre="Reclinación"> Hasta 180 grados </caracteristica>
+            <caracteristica nombre="Reposabrazos"> Ajustables en 2D </caracteristica>
+            <caracteristica nombre="Capacidad de Carga"> Hasta 120 kg </caracteristica>
+        </caracteristicas>
+    </producto>
+</catalogo>

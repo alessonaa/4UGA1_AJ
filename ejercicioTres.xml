@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaracion XML: version y codificacion-->
+<!-- A L E S S I T A -->
+<!-- e j e r c i c i o   D o s -->
+<empleados>
+    <empleado>
+        <nombre> Ana </nombre>
+        <apellido> García </apellido>
+        <edad> 30 </edad>
+        <departamento> Ventas </departamento>
+        <cargo> Ejecutivo de ventas </cargo>
+    </empleado> <!-- Cerramos elemento -->
+    <empleado>
+        <nombre> Luis </nombre>
+        <apellido> Rodriguez </apellido>
+        <edad> 45 </edad>
+        <departamento> Finanzas </departamento>
+        <cargo> Analista financiero </cargo>
+    </empleado> <!-- Cerramos elemento -->
+    <empleado>
+        <nombre> Maria </nombre>
+        <apellido> Lopez </apellido>
+        <edad> 28 </edad>
+        <departamento> Marketing </departamento>
+        <cargo> Especialista en redes sociales </cargo>
+    </empleado> <!-- Cerramos elemento -->
+    <!-- Ejemplo uno -->
+    <empleado>
+        <nombre> Mateo </nombre>
+        <apellido> Estrada </apellido>
+        <edad> 17 </edad>
+        <departamento> Finanzas </departamento>
+        <cargo> Gerente financiero </cargo>
+    </empleado> <!-- Cerramos elemento -->
+    <!-- Ejemplo Dos -->
+    <empleado>
+        <nombre> Alessita </nombre>
+        <apellido> Quevedo </apellido>
+        <edad> 16 </edad>
+        <departamento> Marketing </departamento>
+        <cargo> Especialista en redes sociales </cargo>
+    </empleado> <!-- Cerramos elemento -->
+    <!-- Ejemplo Tres -->
+    <empleado>
+        <nombre> Sofia </nombre>
+        <apellido> Patzan </apellido>
+        <edad> 17 </edad>
+        <departamento> Ventas </departamento>
+        <cargo> Analista en ventas </cargo>
+    </empleado> <!-- Cerramos elemento -->
+</empleados>
